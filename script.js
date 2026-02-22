@@ -28,3 +28,15 @@ function convert(num) {
   }
   return result;
 }
+
+convertBtn.addEventListener("click", () => {
+    if(!Number.isInteger(Number(inputNumber.value))){
+        resultBox.value = "Please enter a valid number."
+    } else if(inputNumber.value < 1){
+        resultBox.value = "Please enter a number greater than or equal to 1."
+    } else if(inputNumber.value > 3999){
+        resultBox.value = "Please enter a number less than or equal to 3999."
+    } else {
+        resultBox.value = convert(inputNumber.value)
+    }
+});
