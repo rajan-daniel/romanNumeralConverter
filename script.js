@@ -1,6 +1,6 @@
 const inputNumber = document.getElementById("number");
 const convertBtn = document.getElementById("convert-btn");
-const resultBox = document.getElementById("result");
+const output = document.getElementById("output");
 
 const convertTable = [
     { number: 1, numeral: "I" },
@@ -30,14 +30,14 @@ function convert(num) {
 }
 
 convertBtn.addEventListener("click", () => {
-    resultBox.classList.toggle("hidden");
-    if(!Number.isInteger(Number(inputNumber.value))){
-        resultBox.value = "Please enter a valid number."
+    output.classList.toggle("hidden");
+    if(!Number.isInteger(Number(inputNumber.value)) || inputNumber.value === ""){
+        output.textContent = "Please enter a valid number."
     } else if(inputNumber.value < 1){
-        resultBox.value = "Please enter a number greater than or equal to 1."
+        output.textContent = "Please enter a number greater than or equal to 1."
     } else if(inputNumber.value > 3999){
-        resultBox.value = "Please enter a number less than or equal to 3999."
+        output.textContent = "Please enter a number less than or equal to 3999."
     } else {
-        resultBox.value = convert(inputNumber.value)
+        output.textContent = convert(inputNumber.value)
     }
 });

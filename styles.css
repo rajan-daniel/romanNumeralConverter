@@ -37,7 +37,7 @@ img {
 #convert-box-header,
 #number,
 #convert-btn,
-#result {
+#output {
   max-width: 400px;
   width: 100%;
 }
@@ -57,7 +57,7 @@ img {
 }
 
 #number,
-#result {
+#output {
   padding: 12px 15px;
   border-radius: 8px;
   border: none;
@@ -70,7 +70,7 @@ img {
   background: rgba(255, 255, 255, 0.9);
 }
 
-#result {
+#output {
   background: rgba(255, 255, 255, 0.6);
   margin-top: 15px;
   font-weight: 600;
