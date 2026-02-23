@@ -30,6 +30,7 @@ function convert(num) {
 }
 
 convertBtn.addEventListener("click", () => {
+    resultBox.classList.toggle("hidden");
     if(!Number.isInteger(Number(inputNumber.value))){
         resultBox.value = "Please enter a valid number."
     } else if(inputNumber.value < 1){
